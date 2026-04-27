@@ -1,0 +1,20 @@
+# قاعدة البيانات
+*.db
+*.sqlite3
+
+# ملفات الإعدادات الحساسة
+config.py
+.env
+
+# ملفات بايثون المؤقتة
+__pycache__/
+*.pyc
+*.pyo
+
+# جلسات تيليثون
+*.session
+*.session-journal
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
